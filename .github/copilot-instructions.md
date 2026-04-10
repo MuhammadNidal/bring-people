@@ -1,0 +1,12 @@
+- [x] Verify that the copilot-instructions.md file in the .github directory is created.
+- [x] Clarify Project Requirements
+- [x] Scaffold the Project
+- [x] Customize the Project
+- [x] Install Required Extensions (none required by setup info)
+- [x] Compile the Project (lint + diagnostics clean; build command execution skipped in this session)
+- [x] Create and Run Task (task file created; run action skipped in this session)
+- [ ] Launch the Project
+- [x] Ensure Documentation is Complete
+- Work through each checklist item systematically.
+- Keep communication concise and focused.
+- Follow development best practices.
